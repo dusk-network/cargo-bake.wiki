@@ -29,8 +29,7 @@ This document describes the binary encoding of the Dusk Smart Contract files.
 | name | `String` | Contract's name  |
 | version | `String` | Contract's version in [SemVer](https://semver.org/)  |
 | authors | `Array<String>` | Contract's Authors  |
-| types | `Object` | reserved, TBD |
-| methods | `Object` | reserved, TBD |
+| abi | `Object` | reserved, TBD |
 
 #### Example
 
@@ -43,8 +42,7 @@ This document describes the binary encoding of the Dusk Smart Contract files.
     "authors": [
       "Dusk Network <dev@dusk.network>"
     ],
-    "types": {},
-    "methods": {}
+    "abi": {},
   },
 }
 ```
